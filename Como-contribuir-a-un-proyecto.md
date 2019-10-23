@@ -21,7 +21,7 @@ Despues escribo los siguientes comandos:
 ```bash
 $ git remote add upstream https://github.com/KristofferC/JuAFEM.jl.git
 $ git remote remove origin
-$ git remote add origin https://github.com/KristofferC/JuAFEM.jl.git
+$ git remote add origin https://github.com/mforets/JuAFEM.jl.git
 ```
 
 Al final queda:
